@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            border-spacing: border-box;
+        }
+
+        header div ul {
+            display: flex;
+            background-color: rgb(186, 122, 247);
+            align-items: center;
+            justify-content: space-around;
+            list-style: none;
+            flex-direction: row;
+            height: 60px;
+        }
+
+        div ul li i {
+            margin-right: 10px;
+        }
+
+        div ul li {
+            font-size: 18px;
+            font-weight: 400;
+            font-family: Orbitron, sans-serif;
+        }
+
+        main {
+            /* width: 1000px; */
+            background-image: url('https://images.unsplash.com/photo-1787126582040-b5639e21ca9c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1NXx8fGVufDB8fHx8fA%3D%3D');
+            background-repeat: no-repeat;
+            background-size: cover;
+            /* padding-left: 40px;
+            padding-top: 40px; */
+            padding: 50px;
+
+            /* height: 700px; */
+
+        }
+
+        main section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+        }
+
+        main section img {
+            border-top-right-radius: 50px;
+            border-bottom-left-radius: 55px;
+            height: 230px;
+            width: 300px;
+            font-weight: 400px;
+            align-items: center;
+            justify-content: center;
+            cursor: grab;
+
+
+        }
+
+        main section div button {
+            display: flex;
+            flex-direction: column;
+            margin-left: 110px;
+            padding: 9px 35px;
+            border: 8px solid aqua;
+            border-radius: 15px;
+            background-color: brown;
+            color: bisque;
+        }
+
+        table {
+            background-color: darkorange;
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            cursor: zoom-out;
+
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        table thead tr {
+            background-color: blueviolet;
+        }
+
+        table tbody tr td {
+            padding: 50px;
+            text-align: center;
+        }
+
+        table thead tr th {
+            padding: 50px;
+        }
+
+        table tbody tr:hover {
+            background-color: deepskyblue;
+            font-size: 25px;
+            color: darkorange;
+        }
+
+        table thead tr:hover {
+            background-color: blanchedalmond;
+            font-size: 20px;
+            color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <ul>
+                <li><i class="bi bi-houses"></i>Home</li>
+                <li><i class="bi bi-flower1"></i>Blog</li>
+                <li><i class="bi bi-person-raised-hand"></i>About</li>
+                <li><i class="bi bi-info-square"></i>Info</li>
+                <li><i class="bi bi-question-circle"></i>Help</li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <section>
+            <div>
+                <img src="https://images.unsplash.com/photo-1786104906545-1cd945de0cfc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw3NHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1786560989416-1faf65e4853a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1MXx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1787165838176-0cfe8be39060?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1MHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1787058130169-7024625dcdac?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzNnx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1787076699305-9dc78e266f33?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyN3x8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1786316016725-592c00de3d4f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxNHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1786801520804-0dbc5011b575?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw4M3x8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1786967626353-dc7ea65a4a67?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw5N3x8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1786575509485-c9ad40a7a953?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMTh8fHxlbnwwfHx8fHw%3D"
+                    alt="">
+                <button>Click</button>
+            </div>
+        </section>
+        <table>
+            <thead>
+                <tr>
+                    <th>S/N</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Email</th>
+                    <th>Gender</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Chisom</td>
+                    <td>16</td>
+                    <td>chisomo@gmail.com</td>
+                    <td>female</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Chioma</td>
+                    <td>18</td>
+                    <td>chiomii@gmail.com</td>
+                    <td>Female</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Ebuka</td>
+                    <td>21</td>
+                    <td>buka@gmail.com</td>
+                    <td>Male</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Amaka</td>
+                    <td>19</td>
+                    <td>amaka@gmail.com</td>
+                    <td>18</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
